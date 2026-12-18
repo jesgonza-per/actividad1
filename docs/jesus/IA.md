@@ -10,11 +10,13 @@
 **Prompt mejorado:**
 El prompt optimizado se ejecutó en OpenCode obteniéndose el archivo Relatos de Papel – Propuesta UX UI.pdf, documento con la propuesta UX UI (definición de colores, logotipo, vistas y ventanas para movil)
 
+**Resultado 2:** Documento de propuesta UX/UI de 9 páginas y 1.140 palabras (sistema de diseño + 8 pantallas).
+
 **Qué falló y cómo lo corregí:** La información generada sugirió secciones que no serían implementadas, por loq ue se priorizó las secciones en cada vista que dieran valor a la aplicación (ejemplo: el documento propone tener una sección de novedades la cual se descartó).
 
-**TIempo utilizado:** 7 minutos.
+**TIempo utilizado:** 50 minutos (optimización del prompt, generar documento, revisión y pdf final).
 
-**Tiempo estimado ahorrado:** Entre 30 a 40 horas aproximadamente, tomando en cuenta que el perfil de los integrates del grupo no es de diseaño
+**Tiempo estimado ahorrado:** Escenario manual alternativo: equipo de 3 UX/UI ≈ 20 horas calendario(aproximadamente). Ahorro: 19.2 horas.
 
 -------
 
@@ -32,7 +34,9 @@ El prompt optimizado se ejecutó en OpenCode obteniéndose el archivo Relatos de
 
 **Líneas generadas:** 7014 (Estructura Json - books.js)
 
-**Tiempo estimado ahorrado:** El tiempo ahorrado es aproximadamente 50 a 70 horas pues se evitaron las tareas de cración de datos, diseño / búsqueda de portadas, taxonomía y categorización del catálogo de prueba 
+**TIempo utilizado:** 10 minutos.
+
+**Tiempo estimado ahorrado:** Escenario manual alternativo: 4 horas en equipo de 3 personas con plantillas. Ahorro de 3.8 horas  
 
 **Capturas:** ver archivo: src/utils/boooks.js
 
@@ -45,7 +49,7 @@ El prompt optimizado se ejecutó en OpenCode obteniéndose el archivo Relatos de
 | Actividades documentadas | 2 |
 | Libros generados | 500 |
 | Líneas de código generadas | 7.014 |
-| Tiempo ahorrado estimado | 80-110 horas |
+| Tiempo ahorrado estimado | 41 horas |
 | Respuestas correctas | 3 |
 | Respuestas parcialmente correctas | 0 |
 | Respuestas incorrectas | 0 |

@@ -2,9 +2,10 @@
 
 Obligatorio para la vídeo-memoria (criterio 6). El detalle de cada uso (prompts, resultado, correcciones, líneas y tiempo) está en un archivo por persona:
 
-- [Yesid](yesid/IA.md): datos de prueba, detalle, checkout, carrito del Header, buscador y catálogo.
-- [Edwin](edwin/IA.md): login y perfil.
-- [Erick](erick/IA.md): carrito en localStorage, responsive y footer.
+- [Yesid](yesid/IA.md): Datos de prueba, detalle, checkout, carrito del Header, buscador y catálogo.
+- [Edwin](edwin/IA.md): Login y perfil.
+- [Erick](erick/IA.md): Carrito en localStorage, responsive y footer.
+- [Jesus](...): Manual UX/UI, data de prueba.
 
 El enunciado pide usar IA para estilos CSS y datos de prueba. La lógica con IA está declarada igualmente en cada archivo.
 
@@ -17,16 +18,17 @@ Criterio: **correcta** = sirvió tal cual; **parcial** = hubo que corregir o aju
 | Yesid | 3 | 1 | 2 | 0 | ~900 | ~6 h |
 | Edwin | 6 | 4 | 2 | 0 | ~415 | ~3 h |
 | Erick | 4 | 3 | 1 | 0 | ~110 | ~1,5 h |
-| **Total** | **13** | **8** | **5** | **0** | **~1.425** | **~10,5 h** |
+| Jesús      | 3  | 3  | 0  | 0  | ~7014     | ~23 h       |
+| **Total** | **16** | **11** | **5** | **0** | **~8.439** | **~33,5 h** |
 
-- % de respuestas correctas: **62 %** (8 de 13)
-- % de respuestas parciales, corregidas a mano: **38 %** (5 de 13)
+- % de respuestas correctas: **68.75 %** (11 de 16)
+- % de respuestas parciales, corregidas a mano: **31.25 %** (5 de 16)
 - % de respuestas incorrectas: **0 %**
 - Correctas o parcialmente correctas, en conjunto: 100 %
-- Líneas de código aproximadas generadas con IA: **~1.425**
-- Tiempo estimado ahorrado: **~10,5 horas**
+- Líneas de código aproximadas generadas con IA: **~8.439**
+- Tiempo estimado ahorrado: **~33,5 horas**
 
-**Cómo se calcularon:** se suman los registros de cada persona. El uso de Erick sobre el carrito en localStorage se cuenta como parcial porque, al integrarlo, hubo que corregir la importación de `useEffect`, la posición de `carritoGuardado` y el `useState` (aunque el código de la IA era correcto). Los tiempos de Yesid y de Erick son estimaciones (Erick no los había rellenado; sus líneas salen de su `AVANCE.md`). No incluye el catálogo de 500 libros y las portadas SVG: quien los generó debe añadir su registro, y con ello subirían las líneas y las horas.
+**Cómo se calcularon:** se suman los registros de cada persona. El uso de Erick sobre el carrito en localStorage se cuenta como parcial porque, al integrarlo, hubo que corregir la importación de `useEffect`, la posición de `carritoGuardado` y el `useState` (aunque el código de la IA era correcto). Los tiempos de Yesid y de Erick son estimaciones (Erick no los había rellenado; sus líneas salen de su `AVANCE.md`). Jesús realizó la generación de los 500 registros de prueba en base al avance de Erick con lo que el prompt fue más ligero.
 
 ## Lecciones aprendidas
 
