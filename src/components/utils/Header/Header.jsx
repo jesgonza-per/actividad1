@@ -1,5 +1,5 @@
 import { useContext, useState } from "react";
-import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import Dropdown from "react-bootstrap/Dropdown";
 import { AuthContext } from "../../../context/auth/AuthContext.jsx";
 import { useCart } from "../../../context/cart/CartContext.jsx";
@@ -18,6 +18,10 @@ export default function Header() {
     const { user } = useContext(AuthContext);
     const { items, cantidad, total, modificarItem, eliminarItem } = useCart();
     const [carritoAbierto, setCarritoAbierto] = useState(false);
+    const { pathname } = useLocation();
+
+    // El enunciado pide el carrito visible solo en la página principal y en la vista de libro.
+    const mostrarCarrito = pathname === "/index" || pathname.startsWith("/catalogo");
 
     // Buscador: lleva al catálogo con el término en la URL (?q=...). Por ahora solo filtra por título.
     const buscar = (e) => {
@@ -58,7 +62,7 @@ export default function Header() {
                 <div className="cuenta">
                     {user ? <Link to="/perfil">Hola, {user.nombre}</Link> : <Link to="/login">Mi cuenta</Link>}
                 </div>
-                <Dropdown
+                {mostrarCarrito && <Dropdown
                     className="shortCart"
                     align="end"
                     autoClose="outside"
@@ -92,7 +96,7 @@ export default function Header() {
                             </>
                         )}
                     </Dropdown.Menu>
-                </Dropdown>
+                </Dropdown>}
             </div>
         </section>
         </>
