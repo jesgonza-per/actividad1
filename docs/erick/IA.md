@@ -72,4 +72,4 @@ Revisa `Footer.jsx` y los estilos del footer en `src/index.css`. Dime qué le fa
 
 - Pedir que la IA trabaje un archivo cada vez me dejó revisar cada cambio antes de seguir.
 - El error del carrito fue mío al integrar, no de la IA: pedir una revisión antes de subir fue lo que lo detectó.
-- Dar contexto, objetivo y límites (solo CSS, sin tocar los `.jsx`, colores del proyecto) hace que la IA no se salga de lo pedido.
+- Dar un contexto completo, objetivo y límites (solo CSS, sin tocar los `.jsx`, colores del proyecto) hace que la IA no se salga de lo pedido.
