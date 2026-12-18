@@ -1,0 +1,159 @@
+Actúa como un Senior Product Designer, UX/UI Designer y especialista en eCommerce. Estoy desarrollando la aplicación web de una librería online llamada Relatos de Papel y necesito una propuesta completa de diseño UX/UI basada en los requisitos funcionales y en los prototipos de Figma adjuntos.
+Contexto del negocio: Relatos de Papel es una librería digital e internacional orientada a la venta de libros físicos y digitales.
+La plataforma permitirá:
+Venta de libros físicos y ebooks.
+Múltiples métodos de pago.
+Gestión y actualización de inventario.
+Historial de pedidos del cliente.
+Seguimiento de envíos.
+Sistema de reseñas moderadas.
+Soporte multilingüe.
+Diseño responsive.
+Acceso desde desktop, tablet y móvil.
+Catálogo amplio de libros.
+Motor de búsqueda avanzado.
+Experiencia accesible según buenas prácticas WCAG.
+Referencias
+Diseño base en Figma: [PEGAR URL FIGMA EDITABLE]
+Prototipo navegable: [PEGAR URL PROTOTIPO]
+Objetivo principal
+La experiencia debe estar centrada en:
+- Descubrimiento de productos.
+- Búsqueda rápida.
+- Conversión a compra.
+- Simplicidad visual.
+- Rendimiento y escalabilidad.
+- Evitar diseños recargados.
+
+TAREA 1: Rediseño del logotipo
+Actualmente el logo ocupa demasiado espacio horizontal y reduce la visibilidad de elementos prioritarios como:
+Buscador
+Carrito
+CTA principales
+Necesito una propuesta de rediseño que:
+Mantenga la identidad de "Relatos de Papel".
+Sea minimalista.
+Sea elegante.
+Sea fácilmente reconocible.
+Funcione correctamente en desktop y móvil.
+Tenga versiones:
+Horizontal
+Compacta
+Isotipo
+Favicon
+
+Indica:
+Concepto visual.
+Tipografía recomendada.
+Paleta de colores.
+Tamaños recomendados.
+
+TAREA 2: Arquitectura UX
+Define:
+Navegación principal
+Logo
+Buscador global
+Categorías
+Idioma
+Cuenta
+Favoritos
+Carrito
+Navegación móvil
+Menú hamburguesa
+Buscador
+Carrito
+Perfil
+
+TAREA 3: Diseñar todas las pantallas
+Genera wireframes detallados y descripción UI de:
+1. Landing Page
+Objetivos:
+Presentar la marca.
+Generar confianza.
+Redirigir a exploración de catálogo.
+
+Secciones:
+Hero principal.
+Beneficios.
+Categorías destacadas.
+Libros destacados.
+Reseñas.
+CTA.
+Footer.
+2. Home
+Elementos:
+Buscador visible permanentemente.
+Resumen de carrito visible permanentemente.
+Slider de novedades.
+Libros recomendados.
+Más vendidos.
+Categorías.
+3. Resultados de búsqueda
+Elementos:
+Filtros laterales.
+Ordenación.
+Vista grid.
+Vista lista.
+Paginación.
+Filtros:
+Autor
+Género
+Idioma
+Precio
+Formato
+Popularidad
+4. Detalle de libro
+Elementos:
+Galería de imágenes.
+Portada ampliable.
+Información principal.
+Descripción.
+Valoraciones.
+Libros relacionados.
+Botón Añadir al carrito.
+5. Carrito
+
+Elementos:
+Modificar cantidades.
+Eliminar productos.
+Resumen de compra.
+Costes de envío.
+Cupón descuento.
+CTA Continuar compra.
+6. Checkout
+
+7. Perfil de usuario
+Secciones:
+Información personal.
+Historial de pedidos.
+Seguimiento.
+Wishlist.
+Configuración.
+Idioma.
+TAREA 4: Sistema de diseño
+
+Proponer:
+Colores
+Primario
+Secundario
+Éxito
+Error
+Fondo
+Texto
+Tipografías
+Principal
+Secundaria
+Componentes
+Botones
+Inputs
+Tarjetas
+Banners
+Modales
+Breadcrumbs
+Diseño Responsive
+
+Breakpoint:
+Mobile
+Tablet
+Desktop
+Large Desktop

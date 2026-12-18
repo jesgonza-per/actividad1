@@ -4,6 +4,10 @@ import Dropdown from "react-bootstrap/Dropdown";
 import { AuthContext } from "../../../context/auth/AuthContext.jsx";
 import { useCart } from "../../../context/cart/CartContext.jsx";
 import { Button } from "../Button/Button.jsx";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faPlus } from '@fortawesome/free-solid-svg-icons';
+import { faMinus } from '@fortawesome/free-solid-svg-icons';
+import { faTrash } from '@fortawesome/free-solid-svg-icons';
 import "./Header.css";
 
 const dinero = (n) => `S/ ${n.toFixed(2)}`;
@@ -80,10 +84,10 @@ export default function Header() {
                                             <small>{i.formato} · {dinero(i.precio)}</small>
                                         </div>
                                         <div className="cantidad">
-                                            <Button variant="secondary" title="Quitar una unidad" onClick={() => modificarItem(i.id, i.cantidad - 1)}>-</Button>
+                                            <Button variant="secondary" title="Quitar una unidad" onClick={() => modificarItem(i.id, i.cantidad - 1)}><FontAwesomeIcon icon={faMinus} className="text-red-400" /></Button>
                                             <span>{i.cantidad}</span>
-                                            <Button variant="secondary" title="Añadir una unidad" onClick={() => modificarItem(i.id, i.cantidad + 1)}>+</Button>
-                                            <Button variant="secondary" title="Eliminar del carrito" onClick={() => eliminarItem(i.id)}>Eliminar</Button>
+                                            <Button variant="secondary" title="Añadir una unidad" onClick={() => modificarItem(i.id, i.cantidad + 1)}><FontAwesomeIcon icon={faPlus} className="text-red-400" /></Button>
+                                            <Button variant="secondary" title="Eliminar del carrito" onClick={() => eliminarItem(i.id)}><FontAwesomeIcon icon={faTrash} className="text-red-400" /></Button>
                                         </div>
                                     </div>
                                 ))}
